@@ -1,0 +1,8 @@
+{
+  "doc_type": "prior_auth",
+  "source": "BlueCross BlueShield Policy Reference",
+  "content": "Prior Authorization Policy — Mental Health Services (CPT 90837)\n\nEligibility Criteria:\nCPT code 90837 (Psychotherapy, 60 minutes) requires prior authorization for all outpatient mental health services beyond 8 sessions per calendar year.\n\nMedical Necessity Requirements:\n1. Documented diagnosis of a qualifying mental health condition (DSM-5 criteria) including but not limited to: Major Depressive Disorder (F32.x, F33.x), Generalized Anxiety Disorder (F41.1), PTSD (F43.10), Bipolar Disorder (F31.x).\n2. Treatment must be provided by a licensed mental health professional (LCSW, LPC, PhD, MD/DO).\n3. Clinical documentation must include: initial assessment, treatment goals, session frequency, and expected duration of treatment.\n4. For sessions 9 and beyond: progress notes demonstrating measurable clinical improvement toward treatment goals.\n\nApproval Timeline:\nStandard review: 3–5 business days.\nUrgent review (documented clinical urgency): 24–72 hours.\n\nDenial Criteria:\nAuthorization may be denied if: no qualifying diagnosis present, provider not in-network, documentation is incomplete, or treatment is deemed not medically necessary based on clinical review.\n\nAppeals Process:\nDenied claims may be appealed within 60 days of denial notice. Level 1 appeal must include additional clinical documentation and treating provider letter of medical necessity.",
+  "payer": "BlueCross BlueShield",
+  "effective_date": "2024-01-01",
+  "procedure_codes": ["90837", "90834", "90832"]
+}

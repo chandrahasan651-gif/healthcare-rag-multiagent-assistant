@@ -1,0 +1,61 @@
+CLINICAL NOTE — PROGRESS NOTE
+
+Patient: [PATIENT_NAME]
+DOB: [DATE]
+MRN: [MRN]
+Attending Physician: [PATIENT_NAME], MD
+Date of Service: [DATE]
+
+CHIEF COMPLAINT:
+Uncontrolled hypertension and new onset chest discomfort.
+
+HISTORY OF PRESENT ILLNESS:
+The patient is a [DEMOGRAPHIC] with a known history of essential hypertension (ICD-10: I10),
+type 2 diabetes mellitus without complications (ICD-10: E11.9), and hyperlipidemia (ICD-10: E78.5).
+
+The patient presents today with a 3-day history of persistent headaches and intermittent chest
+tightness rated 4/10 in severity. Blood pressure readings at home have been consistently
+elevated, ranging from 170/100 to 185/110 mmHg. The patient reports adherence to current
+antihypertensive regimen but notes increased work-related stress over the past month.
+
+No radiation of pain, no diaphoresis, no shortness of breath at rest. No palpitations.
+No syncope or near-syncope events reported.
+
+PHYSICAL EXAMINATION:
+Vitals: BP 178/106 mmHg (right arm, seated), HR 88 bpm, RR 16/min, Temp 98.4°F, SpO2 98% on RA
+General: Alert, oriented x3. No acute distress.
+Cardiovascular: Regular rate and rhythm. No murmurs, rubs, or gallops.
+Respiratory: Clear to auscultation bilaterally. No wheezes or crackles.
+Neurological: No focal deficits. Normal gait and coordination.
+
+DIAGNOSTIC RESULTS:
+- ECG: Normal sinus rhythm. No ST changes or ischemic changes.
+- BMP: BUN 18, Creatinine 1.1 mg/dL, eGFR 72, Potassium 4.2 mEq/L, Glucose 142 mg/dL
+- Lipid Panel: LDL 128 mg/dL, HDL 44 mg/dL, TG 168 mg/dL
+- HbA1c: 7.8% (elevated from last value of 7.2%)
+
+ASSESSMENT:
+1. Hypertensive urgency (ICD-10: I16.0) — BP significantly elevated with associated symptoms.
+   No evidence of end-organ damage at this time.
+2. Type 2 diabetes mellitus, uncontrolled (ICD-10: E11.65) — HbA1c worsened since last visit.
+3. Hyperlipidemia (ICD-10: E78.5) — LDL above target for high-risk patient.
+
+PLAN:
+1. Hypertension:
+   - Add amlodipine 5mg PO daily to current lisinopril 20mg.
+   - Recheck BP in office in 1 week.
+   - Patient education on dietary sodium restriction and stress management.
+
+2. Diabetes:
+   - Increase metformin from 1000mg to 1500mg BID with meals.
+   - Referral to endocrinology for further optimization.
+   - HbA1c recheck in 3 months.
+
+3. Hyperlipidemia:
+   - Increase atorvastatin from 20mg to 40mg nightly.
+   - Repeat lipid panel in 6 weeks.
+
+4. Follow-up in 2 weeks or sooner if symptoms worsen.
+   - Return precautions discussed: severe headache, chest pain, shortness of breath → ED.
+
+ELECTRONICALLY SIGNED: [DATE]
